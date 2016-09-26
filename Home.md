@@ -1,5 +1,7 @@
-![](https://iu.box.com/shared/static/5qvtllw7adtkklqooma4jnae8ijq147d.png)
-# Omega Weather Forecast Service
+<p align="center">
+<img src="https://iu.box.com/shared/static/5qvtllw7adtkklqooma4jnae8ijq147d.png)"></img>
+<h1 align="center">Omega Weather Forecast Service</h1>
+</p>
 
 Welcome to the Omega Weather Forecast Service Wiki! 
 
