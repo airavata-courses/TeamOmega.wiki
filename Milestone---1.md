@@ -1,0 +1,20 @@
+- Microservices
+- Continuous Integration and Deployment
+  - Continuous Integration: Travis-CI
+  - Continuous Deployment: Amazon Codedeploy
+- APIs: REST
+- Sample Web Interface
+- Tools & Technologies
+  - Programming languages
+    - UI 
+      - React js
+    - Server Components
+      - Python (Flask)
+      - Java (Spark, Jersey, Jax-RS)
+      - Node js (Express)
+  - Amazon EC2
+      - Amazon Linux
+  - Load Balancing
+      - Amazon Elastic Load Balancer
+  - Database
+      - MongoDB
