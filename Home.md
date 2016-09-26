@@ -1,0 +1,17 @@
+# Omega Weather Forecast Service
+
+Welcome to the Omega Weather Forecast Service Wiki! 
+
+## Team Members
+- Naveen Jetty
+- Vidya Sagar Kalvakunta
+- Suraj Songire
+- Chaitra Thippana
+
+## Current Build Status:  
+[![Build Status](https://travis-ci.org/airavata-courses/TeamOmega.svg)](https://travis-ci.org/airavata-courses/TeamOmega)
+
+##Overview of Service
+The service takes the date, time and station name as inputs from the user and computes the storm detection and storm clustering algorithms in a Micro Service Architecture communicating with each other using a Gateway and REST protocol.
+
+The mock up architecture of the application is as below:
