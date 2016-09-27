@@ -7,6 +7,7 @@ The registry server api is built using Maven and Java Spark Frameworks along wit
 ### Pre-requisites
 - Java JDK 1.8
 - Maven 3.3.9
+- Mongo DB
 
 ### Installing Maven on Amazon Linux
 Maven runs with JDK version 1.7 by default. So in order to make it work on 1.8 the following steps need to be done.
