@@ -18,3 +18,6 @@ Welcome to the Omega Weather Forecast Service Wiki!
 The service takes the date, time and station name as inputs from the user and computes the storm detection and storm clustering algorithms in a Micro Service Architecture communicating with each other using a Gateway and REST protocol.
 
 The mock up architecture of the application can be found in the [architecture page](https://github.com/airavata-courses/TeamOmega/wiki/Application-Architecture#application-architecture).
+
+## Project Milestones:
+[Milestone 1](https://github.com/airavata-courses/TeamOmega/wiki/Milestone---1)
