@@ -20,4 +20,4 @@ The service takes the date, time and station name as inputs from the user and co
 The mock up architecture of the application can be found in the [architecture page](https://github.com/airavata-courses/TeamOmega/wiki/Application-Architecture#application-architecture).
 
 ## Project Milestones:
-[Milestone 1](https://github.com/airavata-courses/TeamOmega/wiki/Milestone---1)
+* [Milestone 1](https://github.com/airavata-courses/TeamOmega/wiki/Milestone---1)
