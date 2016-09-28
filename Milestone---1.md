@@ -14,8 +14,6 @@
       - Node js (Express)
   - Amazon EC2
       - Amazon Linux
-  - Load Balancing
-      - Amazon Elastic Load Balancer
   - Database
       - MongoDB
 
@@ -27,16 +25,29 @@ The data (station code, time and date) from the form is collected by the data in
 ##Registry:
 All logs (requests, responses and times) are saved in the MongoDB (database).
 ##Storm Detection:
-The Storm Detection service gets the URL data from the API gateway and is triggered. It will output a kml file as zip file  back to API Gateway and make entry to the registry. 
+The Storm Detection service gets the URL data from the API gateway and is triggered. It will output a kmz file back to API Gateway and make entry to the registry. 
 ##Storm Clustering:
-The Storm Clustering service will get the kml file as input from API Gateway and computes an output in the form of a kml zip file. The output is sent back to API Gateway and an entry is made to registry.
+The Storm Clustering service will get the kml file as input from API Gateway and computes an output in the form of a kmz file. The output is sent back to API Gateway and an entry is made to registry.
 ##Forecast Trigger:
 A mock service that makes the decision to run forecasts or not.
 ##Run Weather Forecast:
-A mock service that randomly gives the weather forecast based on a small logic written in java script.
+A mock service that randomly gives the weather forecast based on a small logic written in javascript.
+
+A [Demo Instance](http://52.43.210.8:3000/) can be accessed at 52.43.210.8:3000.
+
 ##Steps to run Milestone-1:
 Visit https://github.com/airavata-courses/TeamOmega.
-The deployment branch contains router,front-end and data ingestor along with the scripts. Remaining micro services are pushed in a separate branch along with their own installation scripts. Excecute accordingly.
+###Branches
+ * Feature-Registry-API (Contains Registry Service)
+ * Feature-StormClustering-API (Contains Storm Clustering Service)
+ * Feature-StormDetection-API (Contains Storm Detection Service)
+ * Development (Contains Data Ingestor, Router and Front-end) 
+
+All the branches have Continuous Integration settings specified in travis.yml files and CodeDeploy settings in appspec.yml files. 
+
+The Registry is deployed to a separate instance and the rest of the services are deployed to a single instance. After all the services are deployed, the weather prediction service can be accessed at port 3000 of the main instance.
+
+
 ###Ports for micro-services
  * API gateway :3000
  * Data Ingestor: 4000
