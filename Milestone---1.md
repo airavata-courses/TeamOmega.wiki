@@ -38,10 +38,10 @@ A [Demo Instance](http://52.43.210.8:3000/) can be accessed at 52.43.210.8:3000.
 ##Steps to run Milestone-1:
 Visit https://github.com/airavata-courses/TeamOmega.
 ###Branches
- * Feature-Registry-API (Contains Registry Service)
- * Feature-StormClustering-API (Contains Storm Clustering Service)
- * Feature-StormDetection-API (Contains Storm Detection Service)
- * Development (Contains Data Ingestor, Router and Front-end) 
+ * Milestone-1-Registry (Contains Registry Service)
+ * Milestone-1-StormClustering (Contains Storm Clustering Service)
+ * Milestone-1-StormDetection (Contains Storm Detection Service)
+ * Milestone-1-Middleware (Contains Data Ingestor, Router and Front-end) 
 
 All the branches have Continuous Integration settings specified in travis.yml files and CodeDeploy settings in appspec.yml files. 
 
