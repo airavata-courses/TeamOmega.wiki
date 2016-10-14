@@ -6,10 +6,10 @@
 Welcome to the Omega Weather Forecast Service Wiki! 
 
 ## Team Members
-- Naveen Jetty
-- Vidya Sagar Kalvakunta
-- Suraj Songire
-- Chaitra Thippana
+- Naveen Jetty (njetty)
+- Vidya Sagar Kalvakunta (vkalvaku)
+- Suraj Songire (ssongire)
+- Chaitra Thippana (cthippan)
 
 ## Current Build Status:  
 [![Build Status](https://travis-ci.org/airavata-courses/TeamOmega.svg)](https://travis-ci.org/airavata-courses/TeamOmega)
