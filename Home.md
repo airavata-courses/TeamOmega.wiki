@@ -21,3 +21,6 @@ The mock up architecture of the application can be found in the [architecture pa
 
 ## Project Milestones:
 * [Milestone 1](https://github.com/airavata-courses/TeamOmega/wiki/Milestone---1)
+
+## Demo
+* [Demo](htpps://http://52.43.210.8:3000/)
