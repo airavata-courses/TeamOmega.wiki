@@ -28,7 +28,7 @@
 ## Mutlilevel Testing
   * Unit test cases are written for each miroservice.
   * Component Testing: In API gateway test cases are written using mocha and chai in nodejs. The API gateway checks if the desired output is delivered for given input.This testing framework allows automating the testing for all the micro-services.
-  * API level testing is done by accessing the output on console. We
+  * API level testing is done by accessing the output on console. 
   * Capacity testing is done using jMeter where we check the default browser Connectivity settings, before executing scripts
 
 ## Plots for Capacity Tests
