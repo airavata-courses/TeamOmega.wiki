@@ -1,4 +1,4 @@
-# Milestone 2
+## Technologies
 * Security :
  Auth0
 * Multilevel Testing
