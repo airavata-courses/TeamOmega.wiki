@@ -17,11 +17,11 @@
 ### Security
  * Authentication : The user is asked to enter his credentials and the Auth0 let him connect through any application (Google or Custom login credentials). Open ID is the default protocol used between Auth0 and applications.
 
-![](https://iu.box.com/s/g1zeddb5jlxwil0cxzr9diqlhykukii0)
+![](https://github.com/sagarkrkv/Omega-Dem/blob/master/d1.PNG)
 
  * Authorization : The user will be asked to provide his credentials only once.The user can request for any number of microservices at given time ,provided he is logged in that session.
 
-  ![](https://iu.box.com/s/kas6op55ahdu57eh65jx92oreccbgjcb)
+  ![]( https://github.com/sagarkrkv/Omega-Dem/blob/master/d2.PNG)
 
 
 
@@ -36,5 +36,4 @@
 ##Containerization
  Each microservice is containerized by including the application and all the required dependencies.
 All the dockerized services are integrated using Travis CI.
-![](https://iu.box.com/s/klx4msqvljqkkf2i2sbprxepe8tnsqgn)
-
+![](https://github.com/sagarkrkv/Omega-Dem/blob/master/d3.jpg)
