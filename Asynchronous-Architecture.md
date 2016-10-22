@@ -1,0 +1,24 @@
+# Implementing asynchronous architecture
+
+
+## Communication between Frontend Client and Server
+
+The main issue with implementing an asynchronous architecture is that server cannot send data to the client without a request from the client.
+This issue can be overcome by only two methods
+* Client polling server at regular intervals
+* Implementing a two-way channel between client and server using websockets
+
+Choosing the first method may create a lot of overhead on the server, and if a response has been received by the application gateway just after a poll request from the client, it has to wait until the next poll request.
+
+So we decided to implement [Socket.io](socket.io) a popular open-source implementation of websockets, to create a two-way channel between the server and client.
+![](https://www.dropbox.com/s/gge2s18fkd6mqn4/Untitled%20Diagram.png?dl=0)   
+
+We are generating a unique value for each client called room, which is a combination of their email id followed by random 15 character string that is generated for each session. xyz@xyz.com-7257ed775cad24ca.On the server, the socket connection of the client will be added to this room. 
+
+## Communication between Server and Microservices:
+
+Asynchronous communication between API gateway and microservices is relatively simple. The microservice after receiving a request from gateway adds it to its queue and sends a message back indicating its status and the connection between them is closed.
+
+After the processing is done, the microservice posts its response to  the server using a REST call.The server upon receiving this information checks if the data needs to be further processed by another microservice, and repeats the same process. 
+
+The room information of the frontend client is embedded in every request, so the API gateway after receiving requests from the microservices posts an update to the frontend using the appropriate socket rooms. 
