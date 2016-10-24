@@ -10,7 +10,7 @@ This issue can be overcome by only two methods
 
 Choosing the first method may create a lot of overhead on the server, and if a response is received by the server just after a poll request from the client, the response has to wait until the next poll request from the client.
 
-So we decided to implement [Socket.io](http://socket.io/) a popular open-source implementation of WebSockets, to enable real-time bidirectional event-based communication between the server and client.
+So we decided to implement [Socket.io](http://socket.io/) a popular open-source implementation of the WebSockets protocol, to enable real-time bidirectional event-based communication between the server and client.
   
 
 We are generating a unique value for each client called room, which is a combination of their email id followed by random 15 character string that is generated for each session. 
