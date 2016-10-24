@@ -32,6 +32,7 @@
   * Capacity testing is done using jMeter where we check the default browser Connectivity settings, before executing scripts
 
 ## Plots for Capacity Tests
+The plots can be found in this [Capacity Tests](https://github.com/airavata-courses/TeamOmega/wiki/Capacity-Tests) page.
 
 ##Containerization
  Each microservice is containerized by including the application and all the required dependencies.
