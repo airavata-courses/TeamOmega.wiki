@@ -11,7 +11,7 @@ This issue can be overcome by only two methods
 Choosing the first method may create a lot of overhead on the server, and if a response is received by the sever just after a poll request from the client, response has to wait until the next poll request from client.
 
 So we decided to implement [Socket.io](socket.io) a popular open-source implementation of websockets, to create a two-way channel between the server and client.
-![Async Architecture](https://iu.box.com/s/v1ik977cbk9hzjo6engiourh0frl5h4e)   
+![Async Architecture](https://iu.box.com/shared/static/v1ik977cbk9hzjo6engiourh0frl5h4e.png)   
 
 We are generating a unique value for each client called room, which is a combination of their email id followed by random 15 character string that is generated for each session. 
 
