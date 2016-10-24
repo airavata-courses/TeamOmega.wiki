@@ -6,11 +6,11 @@
 The main issue with implementing an asynchronous architecture is that server cannot send data to the client without a request from the client.
 This issue can be overcome by only two methods
 * Client polling server at regular intervals
-* Implementing a two-way channel between client and server using websockets
+* Implementing a two-way channel between client and server using WebSockets
 
-Choosing the first method may create a lot of overhead on the server, and if a response is received by the sever just after a poll request from the client, response has to wait until the next poll request from client.
+Choosing the first method may create a lot of overhead on the server, and if a response is received by the server just after a poll request from the client, the response has to wait until the next poll request from the client.
 
-So we decided to implement [Socket.io](socket.io) a popular open-source implementation of websockets, to create a two-way channel between the server and client.
+So we decided to implement [Socket.io](http://socket.io/) a popular open-source implementation of WebSockets, to enable real-time bidirectional event-based communication between the server and client.
   
 
 We are generating a unique value for each client called room, which is a combination of their email id followed by random 15 character string that is generated for each session. 
