@@ -36,7 +36,7 @@ Converted the entire architecture to fully asynchronous mode using guidelines fr
 
 ##Multithreading for configurable wait times
 
-Every request received by the microservices is added to a new thread and made to sleep for a configurable amount of time(presently 10s). After the thread wakes up and the request is processed, the response is posted to API Gateway through a REST call.
+Every request received by the microservices is added to a new thread and made to sleep for a configurable amount of time(presently 10s). After the thread wakes up and the request is processed, and the response is posted to API Gateway through a REST call.
 
 
 ## Multi-level Testing
