@@ -12,6 +12,7 @@ Choosing the first method may create a lot of overhead on the server, and if a r
 
 So we decided to implement [Socket.io](http://socket.io/) a popular open-source implementation of the WebSockets protocol, to enable real-time bidirectional event-based communication between the server and client.
   
+![Socket Architecture](https://iu.box.com/shared/static/uo8fljgdl6lpqzbso5d0vxebmaswrj4a.png)
 
 We are generating a unique value for each client called room, which is a combination of their email id followed by random 15 character string that is generated for each session. 
 
