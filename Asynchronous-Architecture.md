@@ -27,4 +27,7 @@ Asynchronous communication between API gateway and microservices is relatively s
 
 After the processing is done, the microservice posts its response to  the server using a REST call.The server upon receiving this information checks if the data needs to be further processed by another microservice, and repeats the same process. 
 
-The room information of the frontend client is embedded in every request, so the API gateway after receiving requests from the microservices posts an update to the frontend using the appropriate socket rooms. 
+The room information of the frontend client is embedded in every request, so the API gateway after receiving requests from the microservices posts an update to the frontend using the appropriate socket rooms.
+ 
+![Web Async Architecture](https://iu.box.com/shared/static/y2u4g660cvsa4jjk7vy0zs5rt0tzq4ru.gif)
+[Image Source](http://docs.oracle.com/cd/E14571_01/web.1111/e15184/asynch.htm#WSCPT136)
