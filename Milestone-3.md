@@ -17,7 +17,7 @@ It is a robust messaging system, easy to use and works for all major operating s
 ### 2. RabbitMQ Clustering
 We implemented RabbitMQ clustering which was a feature of RabbitMQ. A cluster is formed between the three nodes using Consul to discover the other instances. Request passing and retrieving is visible from the RabbitMQ UI at PORT:15672.
 
-[RabbitMQ Live Demo](52.43.210.8:15672) Username and Password Guest.
+[RabbitMQ Live Demo](http://52.43.210.8:15672) Username and Password Guest.
 
 ![Clustering using RabbitMQ](https://github.com/airavata-courses/TeamOmega/blob/development/Capture.JPG)
 
@@ -25,6 +25,6 @@ We implemented RabbitMQ clustering which was a feature of RabbitMQ. A cluster is
 ### 3. Consul
 For ***service discovery***, ***health check***, and ***service monitoring*** we have used consul service.Consul is a distributed, highly available system. Every node that provides services to Consul runs a Consul agent. Every service will register to the consul and will provide its details. We can also check it on consul UI running on PORT: 8500.
 
-[Consul UI Live Demo](52.43.210.8:15672).
+[Consul UI Live Demo](http://52.43.210.8:15672).
 
 ![Consul Monitoring and Health Check](https://github.com/airavata-courses/TeamOmega/blob/development/Capture2.JPG)
