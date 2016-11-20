@@ -15,12 +15,16 @@ It is a robust messaging system, easy to use and works for all major operating s
 ![](https://www.rabbitmq.com/img/tutorials/python-two.png)
 
 ### 2. RabbitMQ Clustering
-We implemented RabbitMQ clustering which was a feature of RabbitMQ. 2 clusters are formed to communicate using the RabbitMQ. One at IP address 52.15.165.201 and another at IP address 52.15.131.16. Request passing and retrieving is visible from the RabbitMQ UI at PORT: **15672**.
+We implemented RabbitMQ clustering which was a feature of RabbitMQ. A cluster is formed between the three nodes using Consul to discover the other instances. Request passing and retrieving is visible from the RabbitMQ UI at PORT:15672.
+
+[RabbitMQ Live Demo](52.43.210.8:15672) Username and Password Guest.
 
 ![Clustering using RabbitMQ](https://github.com/airavata-courses/TeamOmega/blob/development/Capture.JPG)
 
 
 ### 3. Consul
 For ***service discovery***, ***health check***, and ***service monitoring*** we have used consul service.Consul is a distributed, highly available system. Every node that provides services to Consul runs a Consul agent. Every service will register to the consul and will provide its details. We can also check it on consul UI running on PORT: 8500.
+
+[Consul UI Live Demo](52.43.210.8:15672).
 
 ![Consul Monitoring and Health Check](https://github.com/airavata-courses/TeamOmega/blob/development/Capture2.JPG)
