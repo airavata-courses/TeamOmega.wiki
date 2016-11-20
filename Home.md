@@ -12,7 +12,7 @@ Welcome to the Omega Weather Forecast Service Wiki!
 - Chaitra Thippana (cthippan)
 
 ## Current Build Status:  
-[![Build Status](https://travis-ci.org/airavata-courses/TeamOmega.svg)](https://travis-ci.org/airavata-courses/TeamOmega)
+[![Build Status](https://travis-ci.org/airavata-courses/TeamOmega.svg?branch=Milestone-3-API_GATEWAY)](https://travis-ci.org/airavata-courses/TeamOmega)
 
 ##Overview of Service
 The service takes the date, time and station name as inputs from the user and computes the storm detection and storm clustering algorithms in a Micro Service Architecture communicating with each other using a Gateway and REST protocol.
@@ -21,6 +21,9 @@ The mock up architecture of the application can be found in the [architecture pa
 
 ## Project Milestones:
 * [Milestone 1](https://github.com/airavata-courses/TeamOmega/wiki/Milestone---1)
+* [Milestone 2](https://github.com/airavata-courses/TeamOmega/wiki/Milestone-2)
+* [Milestone 3](https://github.com/airavata-courses/TeamOmega/wiki/Milestone-3)
+
 
 ## Demo
-* [Demo](http://52.43.210.8:3000/)
+* [Demo](http://http://52.15.165.201:3000/)
