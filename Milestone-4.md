@@ -19,7 +19,14 @@ We have integrated the job submission of Mesos cluster by submitting a job to th
 The UI displays the job progress of each and every micro service by communicating with the message queues.
 [Live Demo](http://52.15.165.201:3000)
 
+![](https://www.dropbox.com/s/v9kstl0z5yovp4j/Screenshot%202016-12-14%2013.38.06.png?raw=1)
+![](https://www.dropbox.com/s/chg3s1d61cuu9xn/Screenshot%202016-12-14%2013.38.26.png?raw=1)
+![](https://www.dropbox.com/s/6g2qxqgaynme9ar/Screenshot%202016-12-14%2013.38.45.png?raw=1)
+
 ### User Job History:
+History Tab has been created view the history.
+![](https://www.dropbox.com/s/447z2xq1uxtz4f1/Screenshot%202016-12-14%2013.39.10.png?raw=1)
+
 A Rest API has been created to return a list of all the jobs submitted by the user.
 [Live Demo](http://52.42.119.121:8080/userprocesses/a@c.bc)
 
