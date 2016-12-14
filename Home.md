@@ -23,6 +23,7 @@ The mock up architecture of the application can be found in the [architecture pa
 * [Milestone 1](https://github.com/airavata-courses/TeamOmega/wiki/Milestone---1)
 * [Milestone 2](https://github.com/airavata-courses/TeamOmega/wiki/Milestone-2)
 * [Milestone 3](https://github.com/airavata-courses/TeamOmega/wiki/Milestone-3)
+* [Milestone 4](https://github.com/airavata-courses/TeamOmega/wiki/Milestone-4)
 
 
 ## Demo
