@@ -12,6 +12,7 @@
 * StormClustering - [Milestone-3-StormClustering](https://github.com/airavata-courses/TeamOmega/tree/Milestone-3-StormClustering)
 * StormDetection - [Milestone-3-StormDetection](https://github.com/airavata-courses/TeamOmega/tree/Milestone-3-StormDetection)
 * API Gateway - [development](https://github.com/airavata-courses/TeamOmega/tree/c)
+* Registry - [Feature-Registry-API](https://github.com/airavata-courses/TeamOmega/tree/Feature-Registry-API)
 
 ### Mesos Cluster
 Apache Mesos is an open-source cluster manager. It "provides efficient resource isolation and sharing across distributed applications, or frameworks". The software enables resource sharing in a fine-grained manner, improving cluster utilization.
