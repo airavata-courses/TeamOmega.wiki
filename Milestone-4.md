@@ -48,12 +48,12 @@ Here replace a@c.bc with the username you want the information for.
 	}]
 }
 
-**process**: Last micro service that has served the request
-**status**: Status of last running micro service for the request.
-**last_updated**: Last timestamp when the process had any change.
-**req_loc**: Requested location
-**req_date**: Requested Date
-**req_time**: Time without trailing zeros
+- **process**: Last micro service that has served the request.
+- **status**: Status of last running micro service for the request.
+- **last_updated**: Last timestamp when the process had any change.
+- **req_loc**: Requested location
+- **req_date**: Requested Date
+- **req_time**: Time without trailing zeros
 
 ### Get Process Information:
 A REST Api has been written to get the detailed information of a given process.
