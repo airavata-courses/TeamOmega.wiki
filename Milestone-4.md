@@ -26,6 +26,7 @@ A Rest API has been created to return a list of all the jobs submitted by the us
 Here replace a@c.bc with the username you want the information for.
 
 #### Sample output
+```
 {
 	"processes": [{
 		"_id": 1481705155713,
@@ -47,6 +48,7 @@ Here replace a@c.bc with the username you want the information for.
 		"req_time": "102"
 	}]
 }
+```
 
 - **process**: Last micro service that has served the request.
 - **status**: Status of last running micro service for the request.
@@ -62,6 +64,7 @@ A REST Api has been written to get the detailed information of a given process.
 Here replace 1481705155713 with the process number that you want the information for.
 
 #### Sample Output
+```
 {
 	"process": [{
 		"_id": 585106c346e0fb00017630bf,
@@ -114,3 +117,4 @@ Here replace 1481705155713 with the process number that you want the information
 		"last_updated": "Wed Dec 14 08:46:19 GMT 2016"
 	}]
 }
+```
