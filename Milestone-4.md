@@ -3,8 +3,15 @@
 ## Implemented functionalities
 
 1. Implemented job submission to Mesos Cluster
-2. Display State information of Micro Service Progress
-3. Retrieve jobs submitted by the user
+2. Retrieve and display the final gif files from Mesos. 
+3. Retrieve and resubmit previous jobs of the user
+
+## branches
+* Forecast Trigger - [Forecast-Trigger](https://github.com/airavata-courses/TeamOmega/tree/Forecast-Trigger)
+* Data Ingestor - [Milestone-3-Ingestor](https://github.com/airavata-courses/TeamOmega/tree/Milestone-3-Ingestor)
+* StormClustering - [Milestone-3-StormClustering](https://github.com/airavata-courses/TeamOmega/tree/Milestone-3-StormClustering)
+* StormDetection - [Milestone-3-StormDetection](https://github.com/airavata-courses/TeamOmega/tree/Milestone-3-StormDetection)
+* API Gateway - [development](https://github.com/airavata-courses/TeamOmega/tree/c)
 
 ### Mesos Cluster
 Apache Mesos is an open-source cluster manager. It "provides efficient resource isolation and sharing across distributed applications, or frameworks". The software enables resource sharing in a fine-grained manner, improving cluster utilization.
@@ -12,20 +19,37 @@ Apache Mesos is an open-source cluster manager. It "provides efficient resource 
 ### Apache - Aurora
 Apache Aurora is a Mesos framework for both long-running services and cron jobs. It can scale to tens of thousands of servers, and holds many similarities to Google's Borg scheduler including its rich DSL for configuring services.
 
-### Integration of Mesos Cluster
-We have integrated the job submission of Mesos cluster by submitting a job to the Aurora Job Scheduler and monitor it's progress and are displaying the generated GIF file 
+### Job Submission to Mesos:
 
-### Displaying Job Progress of Micro Services
-The UI displays the job progress of each and every micro service by communicating with the message queues.
-[Live Demo](http://52.15.165.201:3000)
+We decided to use the Apache Thrift API to submit the jobs to the Aurora Scheduler, so we created a new Java based microservice called Forecast Trigger. The forecast_trigger receives jobs from the Storm Clustering through RabbitMQ and submits these jobs to the Aurora Scheduler.
 
-![](https://www.dropbox.com/s/v9kstl0z5yovp4j/Screenshot%202016-12-14%2013.38.06.png?raw=1)
-![](https://www.dropbox.com/s/chg3s1d61cuu9xn/Screenshot%202016-12-14%2013.38.26.png?raw=1)
-![](https://www.dropbox.com/s/6g2qxqgaynme9ar/Screenshot%202016-12-14%2013.38.45.png?raw=1)
+We modified the process command to include cURL command after each process to notify the API Gateway via a GET request of the job completion status.
+
+ `&& curl http://52.15.165.201:3000/home/proc1/room/req_no` 
+
+Here `52.15.165.201:3000`, is the address of the API Gateway, `room` is the unique identity of the socket connection to the front-end and the `req_no` is the request number that is being processed.   
+
+When the API Gateway receives this get request it notifies the client with the status.
+
+After job completes successfully, we again use the cURL command to POST the gif images to the API Gateway.
+ 
+ `curl -F "room=curr_room" -F "req_no=curr_req_no  -F "image=@Surface_multi.gif"  -F "image=@Precip_total.gif" http://52.15.165.201:3000/home/final `
+
+On the API Gateway, after receiving this post call we append the req_no to the image name and save it. The req_no is actually UTC time in milliseconds since epoch to when the request is created, so it's guaranteed to be unique for our test scenario.
+
+The file Surface_mutli.gif is saved as `1481738183150_Surface_multi.gif` where `1481738183150` is the request number.
+
+The API Gateway then sends the source url of these images to the frontend `[\home\Gif_Files\1481738183150_Surface_multi.gif, \home\Gif_Files\1481738183150_Surface_multi.gif]` via the socket connection.    
+
+### Job Resubmission and Status:
+
+When the user selects the History, a REST Call is made to the registry to get the details of all the jobs submitted by the user. 
+
+The details are parsed and stored in a data array and displayed as a table. When the user modifies any value, it get updated in the data array. If the user clicks on the resubmit button, the selected rows will be parsed and sent to the API_Gateway for further parsing.
+
+![](https://www.dropbox.com/s/447z2xq1uxtz4f1/Screenshot%202016-12-14%2013.39.10.png?raw=1)
 
 ### User Job History:
-History Tab has been created view the history.
-![](https://www.dropbox.com/s/447z2xq1uxtz4f1/Screenshot%202016-12-14%2013.39.10.png?raw=1)
 
 A Rest API has been created to return a list of all the jobs submitted by the user.
 [Live Demo](http://52.42.119.121:8080/userprocesses/a@c.bc)
